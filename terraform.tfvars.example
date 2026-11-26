@@ -23,4 +23,4 @@ instance_type = "t3.micro"
 ami_id = "ami-083cf4acad89c8905"
 
 # SSH Access
-allowed_ssh_cidr = "13.204.75.53"
+allowed_ssh_cidr = "My_public_IP/32"
